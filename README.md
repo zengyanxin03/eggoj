@@ -83,3 +83,7 @@ master分支是eggoj平台的前端代码
 
 <img width="2478" height="1306" alt="image" src="https://github.com/user-attachments/assets/9a0c33a1-06a4-43b7-a992-cda39ad4b2d0" />
 
+### 项目演示
+<img width="2522" height="1272" alt="演示2" src="https://github.com/user-attachments/assets/c196ab32-5a1d-4874-b307-17e97006162a" />
+
+
